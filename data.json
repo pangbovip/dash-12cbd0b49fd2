@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-11 08:44",
+ "generated_at": "2026-12-14 08:44",
  "tz": "北京时间",
  "kpi": {
-  "total": 22422424.96681352,
-  "cost": 25412873.0,
-  "pl": -2990448.0331864804,
-  "pl_pct": -11.767453578296639,
+  "total": 22522974.72407464,
+  "cost": 25362329.0,
+  "pl": -2839354.2759253606,
+  "pl_pct": -11.195163803471521,
   "day_change": {
-   "vs": "2026-12-10",
-   "abs": 51449.886184081435,
-   "pct": 0.22998499617761775
+   "vs": "2026-12-11",
+   "abs": 100549.75726111978,
+   "pct": 0.44843391118462533
   }
  },
  "assets": [
@@ -19,13 +19,13 @@
    "sub": "菜百投资金条 999.9‰ · 18 笔",
    "kind": "gold",
    "cost": 1130945.0,
-   "value": 920950.0,
-   "low": 916656.0,
-   "high": 920950.0,
+   "value": 913040.0,
+   "low": 908746.0,
+   "high": 913040.0,
    "estimated": false,
-   "basis": "菜百基础金价 815.0 元/克（2026-12-11）× 1130.0g；区间下沿取菜百回购价 811.2（基础金价 − 3.8）；市场参考 上金所 Au99.99 2026-12-11 08:44（延时） 798.0",
-   "pl": -209995.0,
-   "pl_pct": -18.568100128653473
+   "basis": "菜百基础金价 808.0 元/克（2026-12-14）× 1130.0g；区间下沿取菜百回购价 804.2（基础金价 − 3.8）；市场参考 上金所 Au99.99 2026-12-11 收盘 789.99",
+   "pl": -217905.0,
+   "pl_pct": -19.26751521957301
   },
   {
    "id": "mtfy",
@@ -33,14 +33,14 @@
    "sub": "北京·海淀 · 130㎡",
    "kind": "cn_property",
    "cost": 13000000,
-   "value": 9507677.84824,
-   "low": 8979050.959877856,
-   "high": 10036304.736602144,
+   "value": 9626859.17336,
+   "low": 9091605.803321183,
+   "high": 10162112.543398816,
    "estimated": true,
-   "psm": 73135.983448,
+   "psm": 74052.76287199999,
    "basis": "58同城小区月度均价 × 0.9416（大户型折价，按 2026-10-08 基线校准为 72,000 元/㎡）± 5.6%",
-   "pl": -3492322.1517600007,
-   "pl_pct": -26.864016552000002
+   "pl": -3373140.8266400006,
+   "pl_pct": -25.947237128000005
   },
   {
    "id": "zhjs",
@@ -48,24 +48,24 @@
    "sub": "北京·石景山 · 134.56㎡",
    "kind": "cn_property",
    "cost": 5000000,
-   "value": 7241751.1924075205,
-   "low": 6890526.259575756,
-   "high": 7592976.125239285,
+   "value": 7269264.28901664,
+   "low": 6916704.970999333,
+   "high": 7621823.607033947,
    "estimated": true,
-   "psm": 53818.008267000005,
+   "psm": 54022.475394,
    "basis": "58同城小区月度均价 × 1.0173（参考 cityhouse 三季度 53,900、安居客 50,125，校准为 51,500 元/㎡）± 4.9%",
-   "pl": 2241751.1924075205,
-   "pl_pct": 44.835023848150406
+   "pl": 2269264.28901664,
+   "pl_pct": 45.385285780332794
   },
   {
    "id": "london",
    "name": "One Park Drive 2509",
    "sub": "伦敦·Canary Wharf · 44㎡ 开间（studio）",
    "kind": "uk_property",
-   "cost": 6281928.0,
-   "value": 4752045.926166,
-   "low": 4355353.39667736,
-   "high": 5235514.946480279,
+   "cost": 6231384.0,
+   "value": 4713811.261698,
+   "low": 4320310.495504079,
+   "high": 5193390.3204968395,
    "estimated": true,
    "gbp": {
     "cost": 720000,
@@ -73,14 +73,14 @@
     "low": 499186.62639999995,
     "high": 600065.8971999999
    },
-   "basis": "EPC 面积 44㎡（474 sq ft）× 同楼 2025–26 年二手成交 £1,054–1,267/sqft（中值取 £1,150）；人民币按 2026-12-10 中间价 8.7249 折算（成本也按当日汇率折算，不含汇兑损益）",
-   "pl": -1529882.0738340002,
-   "pl_pct": -24.35370277777778
+   "basis": "EPC 面积 44㎡（474 sq ft）× 同楼 2025–26 年二手成交 £1,054–1,267/sqft（中值取 £1,150）；人民币按 2026-12-11 中间价 8.6547 折算（成本也按当日汇率折算，不含汇兑损益）",
+   "pl": -1517572.7383019999,
+   "pl_pct": -24.353702777777777
   }
  ],
  "gold": {
-  "price": 798.0,
-  "price_label": "上金所 Au99.99 2026-12-11 08:44（延时）",
+  "price": 789.99,
+  "price_label": "上金所 Au99.99 2026-12-11 收盘",
   "live": {
    "date": "2026-12-11",
    "last": 798.0,
@@ -1678,13 +1678,20 @@
     "c": 811.01,
     "l": 806.0,
     "h": 818.0
+   },
+   {
+    "d": "2026-12-11",
+    "o": 811.0,
+    "c": 789.99,
+    "l": 782.5,
+    "h": 820.0
    }
   ],
   "caibai": {
-   "base": 815.0,
-   "buyback": 811.2,
-   "bar_retail": 830.0,
-   "date": "2026-12-11",
+   "base": 808.0,
+   "buyback": 804.2,
+   "bar_retail": 823.0,
+   "date": "2026-12-14",
    "source": "http://www.huangjinjiage.cn/talk/20211114/12426.html",
    "note": "第三方汇总，非菜百官方；本机 curl 被拦，需 WebFetch 手动更新。站点标注 2026-12-10：基础金价 819.0、福字/梯形投资金条 834（基础+15）、页面回购 817（基础−2）；估值按用户口径回购=基础金价−3.8，即 815.2。"
   },
@@ -1984,13 +1991,13 @@
     },
     {
      "m": "2026-12",
-     "v": 77672.03
+     "v": 78645.67
     }
    ],
    "summary": {
-    "latest": 77672.03,
-    "mom_pct": 3.21,
-    "yoy_pct": 3.07
+    "latest": 78645.67,
+    "mom_pct": 4.5,
+    "yoy_pct": 4.36
    },
    "deals": [
     {
@@ -2029,7 +2036,7 @@
      "url": "https://beijing.anjuke.com/gufangjia/xiaoqu-50213/"
     }
    ],
-   "psm_est": 73135.983448
+   "psm_est": 74052.76287199999
   },
   {
    "id": "zhjs",
@@ -2177,13 +2184,13 @@
     },
     {
      "m": "2026-12",
-     "v": 52902.79
+     "v": 53103.78
     }
    ],
    "summary": {
-    "latest": 52902.79,
-    "mom_pct": 1.41,
-    "yoy_pct": -8.55
+    "latest": 53103.78,
+    "mom_pct": 1.8,
+    "yoy_pct": -8.21
    },
    "deals": [],
    "refs": [
@@ -2200,7 +2207,7 @@
      "url": "http://bj.cityhouse.com.cn/marketha/pa0164196sj954/"
     }
    ],
-   "psm_est": 53818.008267000005
+   "psm_est": 54022.475394
   }
  ],
  "london": {
@@ -2675,49 +2682,79 @@
   ]
  },
  "fx": {
-  "gbp_cny": 8.7249,
-  "usd_cny": 6.7053,
-  "date": "2026-12-10",
+  "gbp_cny": 8.6547,
+  "usd_cny": 6.7088,
+  "date": "2026-12-11",
   "kind": "人民银行中间价",
-  "url": "https://www.365area.com/news/pbc_20261210"
+  "url": "https://www.365area.com/news/pbc_20261211"
  },
  "news": {
-  "as_of": "2026-12-11",
-  "window_note": "本期覆盖12月10日早间简报之后至12月11日早间（约24小时）。海得利兹近亿元A轮（12月8日已覆盖）、俐玛精测数亿元融资（12月8日报道）、装库科技B轮（12月9日17:34发布）均在本期窗口之前，未重复计入。Mecka 1.26亿美元C轮于12月8日宣布，亦在窗口之前。",
+  "as_of": "2026-12-14",
+  "window_note": "本期为周一简报，覆盖12月11日早间简报之后至12月14日早间（含周末，约72小时）。周末一级市场披露很少，12月12–13日未见新增的大规模行业融资首发。上期已覆盖的12月10日及之前事件（灵熹光子、LongCore AI、芯生视界、LogicOrigin、聚合聚变等）不重复计入。",
   "sectors": [
    {
     "key": "semiconductors",
     "name": "半导体",
     "items": [
      {
-      "date": "2026-12-10",
-      "company": "灵熹光子",
-      "round": "多轮融资（投资界数据库记为Pre-A轮）",
-      "amount": "累计数亿元人民币",
-      "investors": "盛宇投资、芯禾资本、华控基金、乾融控股、云岫资本等；中科创星、西科控股旗下基金大额增持；云岫资本任独家财务顾问",
-      "summary": "北京，脱胎于中科院西安光机所，硅光芯片与光引擎/光互连，拟推进6.4T光引擎研发，已与多家头部企业合作。资金用于面向量产的光芯片与电芯片流片、光引擎先进封装及量产测试线建设。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/199712.shtml"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "LongCore AI（上海龙恪恪信息科技）",
-      "round": "天使轮",
-      "amount": "数千万元人民币（投资界数据库）",
-      "investors": "梅花创投领投",
-      "summary": "AI芯片设计平台，资金用于芯片设计类Agent研发与NPU/GPU IP研发，推进商业化落地。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/199713.shtml"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "Lucidean（美国）",
+      "date": "2026-12-11",
+      "company": "天成先进（珠海）",
       "round": "A轮",
-      "amount": "4400万美元，累计融资超6000万美元",
-      "investors": "Socratic Partners领投；Intel Capital、Hudson River Trading、Acclimate Ventures及老股东参与",
-      "summary": "圣巴巴拉，面向AI数据中心的光互连技术，目标在每通道400G速率下恢复信号强度而不改动周边电路与网络；技术目前仍处演示阶段，资金用于产品化。",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/"
+      "amount": "4.8亿元人民币",
+      "investors": "国家产业投资基金二期领投；中兴新通讯、深创投、珠海高新等原股东跟投；建信投资、上海联影微电子、诚通科创、航天投资、中信金石等新进股东跟投",
+      "summary": "国有控股的晶圆级立体集成/先进封装企业（2.5D/3D TSV、2.5D Fanout、UHD-FCBGA等）。资金重点用于补充2.5D/3D相关关键设备、推进研发与产能布局。科创板日报12月9日率先披露，投资界12月11日发布。",
+      "source": "投资界",
+      "url": "https://news.pedaily.cn/202612/573126.shtml"
+     },
+     {
+      "date": "2026-12-11",
+      "company": "长缨超存（上海）",
+      "round": "天使轮",
+      "amount": "近亿元人民币",
+      "investors": "某顶级机构领投，石溪资本、联想创投、复容投资跟投",
+      "summary": "2026年7月成立，复旦团队（创始人刘春森）基于二维半导体材料研发新型存储芯片，目标让非易失存储达到纳秒级、内存级速度。资金用于技术研发及量产迭代。",
+      "source": "36氪硬氪首发",
+      "url": "https://www.icviews.cn/news/38791/7"
+     },
+     {
+      "date": "2026-12-11",
+      "company": "海极半导体（浙江杭州）",
+      "round": "A轮",
+      "amount": "数千万元人民币",
+      "investors": "元齐资本领投，杭实智投、富阳产投跟投",
+      "summary": "创始人王春波曾任京东方供应链负责人。TGV玻璃基显示与先进封装平台，从MicroLED显示切入，拓展NPO/CPO、射频等封装应用。资金用于TGV全工艺产线产能扩容。",
+      "source": "投资界",
+      "url": "https://www.pedaily.cn/first/199996.shtml"
+     },
+     {
+      "date": "2026-12-11",
+      "company": "科微量子（北京）",
+      "round": "Pre-A轮",
+      "amount": "近亿元人民币",
+      "investors": "普华资本、北创投、金雨茂物、厦门恒兴集团、长沙泽丰基金等；华峰资本任财务顾问",
+      "summary": "量子传感与量子精密测量产品研发商（里德堡原子、原子钟等方向）。资金重点投向核心技术攻关和系列化产品。",
+      "source": "界面新闻·观点网",
+      "url": "https://www.guandian.hk/article/20261211/10096438.html"
+     },
+     {
+      "date": "2026-12-11",
+      "company": "晶存科技（深圳，拟港股上市 06800）",
+      "round": "港股IPO招股中",
+      "amount": "发售价216–230港元，募资最多约10.67亿港元",
+      "investors": "基石投资者包括鼎晖、高瓴/腾讯投资的高腾国际等",
+      "summary": "独立嵌入式存储芯片厂商，12月10–15日招股，预计12月18日在港交所主板挂牌。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcrski3804732.shtml"
+     },
+     {
+      "date": "2026-12-14",
+      "company": "存储行业（行业动态）",
+      "round": "—",
+      "amount": "—",
+      "investors": "—",
+      "summary": "虎嗅分析：铠侠已向SEC保密递交赴美上市申请，英伟达供应及产能承诺升至3900亿美元，Nscale因融资未落实暂停美国数据中心建设；文章提示存储扩产约束减弱、需求兑现存不确定性，周期拐点或早于预期。",
+      "source": "虎嗅·投资界",
+      "url": "https://news.pedaily.cn/202612/573174.shtml"
      }
     ]
    },
@@ -2726,44 +2763,44 @@
     "name": "人工智能",
     "items": [
      {
-      "date": "2026-12-10",
-      "company": "芯生视界（北京）",
-      "round": "天使轮",
-      "amount": "数亿元人民币",
-      "investors": "国寿资本领投，复星锐正、昌发展集团、首发展创投跟投",
-      "summary": "2026年2月成立，孵化自北京大学与上海科技大学脑机接口团队，植入式视觉脑机接口；自研28纳米神经刺激芯片已在人体研究中完成功能验证。资金用于团队建设、核心技术研发和昌平一期生产基地建设。",
-      "source": "Z Potentials·AITNT",
-      "url": "https://www.aitntnews.com/newDetail.html?newId=32094"
-     },
-     {
       "date": "2026-12-11",
-      "company": "DeepSeek（传闻，公司未回应）",
+      "company": "驭算智能（上海）",
+      "round": "Pre-A轮",
+      "amount": "数千万元人民币",
+      "investors": "赛智伯乐领投（新时空报道）；投资界称获风险投资、产业资本与政府资金支持",
+      "summary": "AI基础设施服务商，押注世界模型AI Infra：世界模型运行优化、异构算力调度、模型与国产芯片适配（称已让17款国产芯片可生产调度）。",
+      "source": "投资界",
+      "url": "https://news.pedaily.cn/202612/573131.shtml"
+     },
+     {
+      "date": "2026-12-14",
+      "company": "百曜科技（Vitaura）",
+      "round": "连续两轮融资",
+      "amount": "未披露",
+      "investors": "华控基金、康君资本、零一创投、凯泰资本、齐济投资等",
+      "summary": "AI虚拟细胞（AIVC）企业，半年内第四轮融资。资金用于底层算法、两条高通量数据产线建设及肿瘤、再生医学、抗衰老领域商业化。",
+      "source": "投资界首发",
+      "url": "https://news.pedaily.cn/202612/573176.shtml"
+     },
+     {
+      "date": "2026-12-14",
+      "company": "OpenAI（美国，传闻）",
       "round": "拟IPO",
-      "amount": "传寻求约2500亿美元（约1.6万亿元人民币）估值",
+      "amount": "募资规模与目标估值未定；上一轮估值1.25万亿美元",
       "investors": "—",
-      "summary": "据知情人士，DeepSeek计划在明年2月初之前提交上海上市申请文件；估值较几个月前大幅抬升。截至发稿公司未回应，属市场传闻。",
-      "source": "蓝鲸新闻·投资界",
-      "url": "https://www.pedaily.cn/first/199919.shtml"
+      "summary": "据报道OpenAI私下向IPO行业人士表示，对2027年上半年上市持乐观态度，力争最早于2027年初做好上市准备。",
+      "source": "界面新闻·投资界",
+      "url": "https://www.pedaily.cn/first/200275.shtml"
      },
      {
-      "date": "2026-12-10",
-      "company": "Runlayer（美国）",
-      "round": "B轮",
-      "amount": "9000万美元，估值8.5亿美元，累计融资1.32亿美元",
-      "investors": "Iconiq领投；天使投资人包括微软CEO萨提亚·纳德拉、微软AI负责人苏莱曼、杰夫·韦纳",
-      "summary": "企业级AI智能体（MCP）安全与治理平台：为智能体分配身份、限制权限、记录行为、发现员工私自引入的影子智能体。本轮为一周内完成的预先融资，是公司一年内第三轮。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "Conduct（英国）",
-      "round": "新一轮",
-      "amount": "1亿美元，投后估值13.5亿美元",
-      "investors": "Iconiq领投，Index Ventures、Creandum等老股东参与",
-      "summary": "伦敦，三位前Palantir高管2024年创立，用AI帮助大型企业理解并更新老旧软件系统。距上一轮（6000万美元A轮）不到6个月，估值约为此前投后3亿美元的4.5倍。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+      "date": "2026-12-14",
+      "company": "AI算力融资（行业动态）",
+      "round": "芯片担保债务",
+      "amount": "累计约2320亿美元（截至12月）",
+      "investors": "—",
+      "summary": "金融时报测算，以芯片为担保举债购入GPU再出租给AI公司的融资规模达2320亿美元，几乎全部在今年完成；SpaceX近期完成440亿美元同类交易，博通协助为Anthropic相关芯片筹集980亿美元债务。",
+      "source": "格隆汇·新浪财经",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-14/doc-inkczzwv4707874.shtml"
      }
     ]
    },
@@ -2772,74 +2809,24 @@
     "name": "机器人",
     "items": [
      {
-      "date": "2026-12-10",
-      "company": "LogicOrigin（逻辑起源）",
-      "round": "天使轮",
-      "amount": "超亿元人民币",
-      "investors": "禾赛科技领投，地平线、阳光电源产业基金仁发投资、华测导航参与",
-      "summary": "首次公开亮相，CEO尹炜曾任地平线世界模型团队负责人。定位“物理AI的Claude Code”，用真实操作经验搭建物理沙盒，做代码驱动的物理后训练，构建可端侧部署的具身模型；已与Sharpa签署战略合作。",
-      "source": "机器之心·网易",
-      "url": "https://www.163.com/dy/article/LDPHSU520511AQHO.html"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "山东未来机器人",
-      "round": "C轮",
-      "amount": "数亿元人民币",
-      "investors": "兖矿资本、中信建投资本、中国信保",
-      "summary": "威海，深海作业机器人研发制造，将深化深海作业机器人国产化并拓展铺缆机器人等装备。此前2026年1月完成数亿元B轮。",
-      "source": "投资界·VC情报局",
-      "url": "https://vc.pedaily.cn/invest/469248.html"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "埃禾森智能科技",
-      "round": "天使+轮",
+      "date": "2026-12-11",
+      "company": "原力无限（杭州，具身大脑）",
+      "round": "Pre-B轮",
       "amount": "数千万元人民币",
-      "investors": "祥峰投资领投，清闲智能、Alphaist Partners、库犸科技、桥麦资本跟投；源合资本任独家财务顾问",
-      "summary": "杭州，柔性电子皮肤/智能传感器，资金用于团队建设和产线搭建。",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4105776324380423"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "绿野行踪",
-      "round": "Pre-A轮",
-      "amount": "亿元级人民币",
       "investors": "未披露",
-      "summary": "上海，封闭及半封闭场地无人驾驶载人接驳车与平台，已获数千台意向订单；华北生产基地与交付中心即将建成投产，支撑交付及日韩等海外市场。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/199785.shtml"
+      "summary": "杭州网12月11日报道“刚完成”。以隐式世界模型为核心路线，三个月内第四轮融资，此前已接连完成近10亿元A轮、A+轮；累计订单金额超5亿元。",
+      "source": "每日商报·杭州网",
+      "url": "https://hznews.hangzhou.com.cn/jingji/content/2026-12/11/content_9404887.htm"
      },
      {
-      "date": "2026-12-10",
-      "company": "Overland AI（美国）",
-      "round": "B轮",
-      "amount": "3.6亿美元，估值15亿美元（含TriplePoint Capital牵头的6000万美元风险债务）",
-      "investors": "Benchmark领投，Paradigm、NEA、Sands Capital等参与",
-      "summary": "自动驾驶地面车辆（军用），已在美军部署测试，累计融资超5亿美元、合同超2.3亿美元。资金用于建设机器人制造工厂、扩产及国际业务。",
-      "source": "PANews",
-      "url": "https://www.panewslab.com/zh-hant/articles/01a25da8-3250-722a-97ef-52522b8e0570"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "Slip Robotics（美国）",
-      "round": "C轮",
-      "amount": "6000万美元，累计融资1.05亿美元",
-      "investors": "Event Horizon Capital领投",
-      "summary": "亚特兰大，装卸月台自动装车机器人，可将原本约45分钟的叉车装车缩短至约5分钟。资金用于扩产、部署与现场服务团队建设。",
-      "source": "Slip Robotics",
-      "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "Black Forest Labs收购mimic robotics（并购）",
-      "round": "并购",
-      "amount": "未披露",
-      "investors": "Black Forest Labs",
-      "summary": "德国图像/视频生成模型公司Black Forest Labs收购苏黎世全栈机器人学习公司mimic（2024年由苏黎世联邦理工研究者创立），60余人并入，成立Black Forest Labs Robotics部门，面向制造商部署端到端机器人系统。",
-      "source": "Black Forest Labs",
-      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+      "date": "2026-12-14",
+      "company": "追觅（机器人/智能硬件）",
+      "round": "公司动态",
+      "amount": "旗下多家公司股权被冻结，合计超1300万元",
+      "investors": "—",
+      "summary": "天眼查显示追觅锋行科技（苏州）、星空计划（上海）汽车零部件制造等公司股权被冻结。追觅回应称系诉讼中对方申请的财产保全，属正常司法程序，不影响日常经营。",
+      "source": "财联社·投资界",
+      "url": "https://www.pedaily.cn/first/200271.shtml"
      }
     ]
    },
@@ -2848,24 +2835,14 @@
     "name": "新材料",
     "items": [
      {
-      "date": "2026-12-10",
-      "company": "湄南高科（西安湄南生物科技）",
-      "round": "B+轮",
-      "amount": "数千万元人民币",
-      "investors": "陕西嘉宣、真芯云科技等产业资本",
-      "summary": "新型绿色生态复合新材料，核心技术获国际领先评价；资金用于西安总部二期建设、产品研发及市场拓展。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/199762.shtml"
-     },
-     {
-      "date": "2026-12-10",
-      "company": "苏州中科生物医用材料",
-      "round": "A轮",
-      "amount": "千万级美元",
-      "investors": "领航新界领投，向新力基金及老股东参与",
-      "summary": "2016年成立，突破PEEK高温精密注塑及特种工程塑料纳米改性技术，研发全球首个PEEK人工关节植入物（国家创新医疗器械）。资金用于全球化推广和骨健康产品矩阵。",
-      "source": "智通财经·网易",
-      "url": "https://www.163.com/dy/article/LDQ8336505198UNI.html"
+      "date": "2026-12-11",
+      "company": "中创空天（湖南岳阳）",
+      "round": "B轮",
+      "amount": "未披露",
+      "investors": "尚颀资本（上汽投资旗下）",
+      "summary": "航空航天高端轻合金材料与构件制造商（铝合金整体锻环、铝锂合金等），承接中南大学钟掘院士团队成果。来源为投资界VC情报局投融资数据库记录，未见媒体首发报道。",
+      "source": "投资界VC情报局",
+      "url": "https://vc.pedaily.cn/invest"
      }
     ]
    },
@@ -2874,24 +2851,34 @@
     "name": "新能源",
     "items": [
      {
-      "date": "2026-12-10",
-      "company": "聚合聚变（合肥）",
-      "round": "Pre-A轮",
-      "amount": "数亿元人民币",
-      "investors": "市场化头部机构领投（文章未点名）；投资界数据库列示混沌投资、金镒资本、厚雪资本、东方嘉富、国科创投、普华资本、TCL创投等",
-      "summary": "FRC（场反位形）脉冲磁约束聚变装置研制。资金用于装置研制、研发团队扩充和实验条件建设，推进工程化验证。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/199690.shtml"
+      "date": "2026-12-11",
+      "company": "Karman Industries（美国）",
+      "round": "B轮",
+      "amount": "3.2亿美元，投后估值16亿美元",
+      "investors": "Interlagos、Riot Ventures共同领投；Google、Microsoft、Vertiv等参与",
+      "summary": "洛杉矶，AI数据中心无水冷却（超临界CO2冷却机组），首批机组预计2027年夏交付。资金用于建设工厂。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/"
      },
      {
-      "date": "2026-12-10",
-      "company": "Beebop（比利时）",
-      "round": "A轮",
-      "amount": "2000万美元",
-      "investors": "Left Lane Capital领投，Acclimate Ventures、Susquehanna Sustainable Investments参与，Angular Ventures、Contrarian Ventures跟投",
-      "summary": "安特卫普，分布式能源（户用电池、电动车、光伏）调度基础设施，已接入1.8GW灵活电力，客户包括Engie、Axpo等。",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower-energy-bills-302962501.html"
+      "date": "2026-12-13",
+      "company": "曦华波源（安徽）",
+      "round": "天使轮",
+      "amount": "未披露",
+      "investors": "兴富资本旗下曦合未来基金领投",
+      "summary": "2025年3月成立，可控核聚变核心零部件：高功率太赫兹回旋管及电子回旋共振加热（ECRH）系统，覆盖28–210GHz。资金用于产品研发、工艺与测试平台建设。",
+      "source": "每日经济新闻·新浪财经",
+      "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-13%2Fdoc-inkcypvp5157235.shtml"
+     },
+     {
+      "date": "2026-12-12",
+      "company": "海辰储能 / 宁德时代（行业动态）",
+      "round": "—",
+      "amount": "宁德时代为波兰两项目供货超200MW/800MWh",
+      "investors": "—",
+      "summary": "12月12日海辰储能生态日发布光储融合全场景一体化解决方案及大型长时储能场站解决方案；宁德时代与可再生能源开发商Qair签署波兰储能供货协议。",
+      "source": "证券日报·新浪财经",
+      "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-14%2Fdoc-inkczzwm1745675.shtml"
      }
     ]
    }
@@ -2899,13 +2886,17 @@
  },
  "stale": {
   "sge_hist": false,
-  "sge_live": false,
+  "sge_live": true,
   "fx": false,
   "58_mtfy": false,
   "58_zhjs": false,
-  "lr": false
+  "lr": true
  },
- "warnings": [],
+ "warnings": [
+  "sge_live: SGE live price 0 (closed?)",
+  "fx 20261214: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+  "lr: HTTP Error 403: Forbidden"
+ ],
  "raw": {
   "sge_hist": [
    {
@@ -4496,6 +4487,13 @@
     "c": 811.01,
     "l": 806.0,
     "h": 818.0
+   },
+   {
+    "d": "2026-12-11",
+    "o": 811.0,
+    "c": 789.99,
+    "l": 782.5,
+    "h": 820.0
    }
   ],
   "sge_live": {
@@ -4507,11 +4505,11 @@
    "fetched_at": "2026-12-11 08:44"
   },
   "fx": {
-   "gbp_cny": 8.7249,
-   "usd_cny": 6.7053,
-   "date": "2026-12-10",
+   "gbp_cny": 8.6547,
+   "usd_cny": 6.7088,
+   "date": "2026-12-11",
    "kind": "人民银行中间价",
-   "url": "https://www.365area.com/news/pbc_20261210"
+   "url": "https://www.365area.com/news/pbc_20261211"
   },
   "58_mtfy": [
    [
@@ -4657,13 +4655,13 @@
     },
     {
      "m": "2026-12",
-     "v": 77672.03
+     "v": 78645.67
     }
    ],
    {
-    "latest": 77672.03,
-    "mom_pct": 3.21,
-    "yoy_pct": 3.07
+    "latest": 78645.67,
+    "mom_pct": 4.5,
+    "yoy_pct": 4.36
    }
   ],
   "58_zhjs": [
@@ -4810,13 +4808,13 @@
     },
     {
      "m": "2026-12",
-     "v": 52902.79
+     "v": 53103.78
     }
    ],
    {
-    "latest": 52902.79,
-    "mom_pct": 1.41,
-    "yoy_pct": -8.55
+    "latest": 53103.78,
+    "mom_pct": 1.8,
+    "yoy_pct": -8.21
    }
   ],
   "lr": [
@@ -5272,42 +5270,72 @@
    }
   ],
   "news": {
-   "as_of": "2026-12-11",
-   "window_note": "本期覆盖12月10日早间简报之后至12月11日早间（约24小时）。海得利兹近亿元A轮（12月8日已覆盖）、俐玛精测数亿元融资（12月8日报道）、装库科技B轮（12月9日17:34发布）均在本期窗口之前，未重复计入。Mecka 1.26亿美元C轮于12月8日宣布，亦在窗口之前。",
+   "as_of": "2026-12-14",
+   "window_note": "本期为周一简报，覆盖12月11日早间简报之后至12月14日早间（含周末，约72小时）。周末一级市场披露很少，12月12–13日未见新增的大规模行业融资首发。上期已覆盖的12月10日及之前事件（灵熹光子、LongCore AI、芯生视界、LogicOrigin、聚合聚变等）不重复计入。",
    "sectors": [
     {
      "key": "semiconductors",
      "name": "半导体",
      "items": [
       {
-       "date": "2026-12-10",
-       "company": "灵熹光子",
-       "round": "多轮融资（投资界数据库记为Pre-A轮）",
-       "amount": "累计数亿元人民币",
-       "investors": "盛宇投资、芯禾资本、华控基金、乾融控股、云岫资本等；中科创星、西科控股旗下基金大额增持；云岫资本任独家财务顾问",
-       "summary": "北京，脱胎于中科院西安光机所，硅光芯片与光引擎/光互连，拟推进6.4T光引擎研发，已与多家头部企业合作。资金用于面向量产的光芯片与电芯片流片、光引擎先进封装及量产测试线建设。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/199712.shtml"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "LongCore AI（上海龙恪恪信息科技）",
-       "round": "天使轮",
-       "amount": "数千万元人民币（投资界数据库）",
-       "investors": "梅花创投领投",
-       "summary": "AI芯片设计平台，资金用于芯片设计类Agent研发与NPU/GPU IP研发，推进商业化落地。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/199713.shtml"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "Lucidean（美国）",
+       "date": "2026-12-11",
+       "company": "天成先进（珠海）",
        "round": "A轮",
-       "amount": "4400万美元，累计融资超6000万美元",
-       "investors": "Socratic Partners领投；Intel Capital、Hudson River Trading、Acclimate Ventures及老股东参与",
-       "summary": "圣巴巴拉，面向AI数据中心的光互连技术，目标在每通道400G速率下恢复信号强度而不改动周边电路与网络；技术目前仍处演示阶段，资金用于产品化。",
-       "source": "Unite.AI",
-       "url": "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/"
+       "amount": "4.8亿元人民币",
+       "investors": "国家产业投资基金二期领投；中兴新通讯、深创投、珠海高新等原股东跟投；建信投资、上海联影微电子、诚通科创、航天投资、中信金石等新进股东跟投",
+       "summary": "国有控股的晶圆级立体集成/先进封装企业（2.5D/3D TSV、2.5D Fanout、UHD-FCBGA等）。资金重点用于补充2.5D/3D相关关键设备、推进研发与产能布局。科创板日报12月9日率先披露，投资界12月11日发布。",
+       "source": "投资界",
+       "url": "https://news.pedaily.cn/202612/573126.shtml"
+      },
+      {
+       "date": "2026-12-11",
+       "company": "长缨超存（上海）",
+       "round": "天使轮",
+       "amount": "近亿元人民币",
+       "investors": "某顶级机构领投，石溪资本、联想创投、复容投资跟投",
+       "summary": "2026年7月成立，复旦团队（创始人刘春森）基于二维半导体材料研发新型存储芯片，目标让非易失存储达到纳秒级、内存级速度。资金用于技术研发及量产迭代。",
+       "source": "36氪硬氪首发",
+       "url": "https://www.icviews.cn/news/38791/7"
+      },
+      {
+       "date": "2026-12-11",
+       "company": "海极半导体（浙江杭州）",
+       "round": "A轮",
+       "amount": "数千万元人民币",
+       "investors": "元齐资本领投，杭实智投、富阳产投跟投",
+       "summary": "创始人王春波曾任京东方供应链负责人。TGV玻璃基显示与先进封装平台，从MicroLED显示切入，拓展NPO/CPO、射频等封装应用。资金用于TGV全工艺产线产能扩容。",
+       "source": "投资界",
+       "url": "https://www.pedaily.cn/first/199996.shtml"
+      },
+      {
+       "date": "2026-12-11",
+       "company": "科微量子（北京）",
+       "round": "Pre-A轮",
+       "amount": "近亿元人民币",
+       "investors": "普华资本、北创投、金雨茂物、厦门恒兴集团、长沙泽丰基金等；华峰资本任财务顾问",
+       "summary": "量子传感与量子精密测量产品研发商（里德堡原子、原子钟等方向）。资金重点投向核心技术攻关和系列化产品。",
+       "source": "界面新闻·观点网",
+       "url": "https://www.guandian.hk/article/20261211/10096438.html"
+      },
+      {
+       "date": "2026-12-11",
+       "company": "晶存科技（深圳，拟港股上市 06800）",
+       "round": "港股IPO招股中",
+       "amount": "发售价216–230港元，募资最多约10.67亿港元",
+       "investors": "基石投资者包括鼎晖、高瓴/腾讯投资的高腾国际等",
+       "summary": "独立嵌入式存储芯片厂商，12月10–15日招股，预计12月18日在港交所主板挂牌。",
+       "source": "新浪财经",
+       "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcrski3804732.shtml"
+      },
+      {
+       "date": "2026-12-14",
+       "company": "存储行业（行业动态）",
+       "round": "—",
+       "amount": "—",
+       "investors": "—",
+       "summary": "虎嗅分析：铠侠已向SEC保密递交赴美上市申请，英伟达供应及产能承诺升至3900亿美元，Nscale因融资未落实暂停美国数据中心建设；文章提示存储扩产约束减弱、需求兑现存不确定性，周期拐点或早于预期。",
+       "source": "虎嗅·投资界",
+       "url": "https://news.pedaily.cn/202612/573174.shtml"
       }
      ]
     },
@@ -5316,44 +5344,44 @@
      "name": "人工智能",
      "items": [
       {
-       "date": "2026-12-10",
-       "company": "芯生视界（北京）",
-       "round": "天使轮",
-       "amount": "数亿元人民币",
-       "investors": "国寿资本领投，复星锐正、昌发展集团、首发展创投跟投",
-       "summary": "2026年2月成立，孵化自北京大学与上海科技大学脑机接口团队，植入式视觉脑机接口；自研28纳米神经刺激芯片已在人体研究中完成功能验证。资金用于团队建设、核心技术研发和昌平一期生产基地建设。",
-       "source": "Z Potentials·AITNT",
-       "url": "https://www.aitntnews.com/newDetail.html?newId=32094"
-      },
-      {
        "date": "2026-12-11",
-       "company": "DeepSeek（传闻，公司未回应）",
+       "company": "驭算智能（上海）",
+       "round": "Pre-A轮",
+       "amount": "数千万元人民币",
+       "investors": "赛智伯乐领投（新时空报道）；投资界称获风险投资、产业资本与政府资金支持",
+       "summary": "AI基础设施服务商，押注世界模型AI Infra：世界模型运行优化、异构算力调度、模型与国产芯片适配（称已让17款国产芯片可生产调度）。",
+       "source": "投资界",
+       "url": "https://news.pedaily.cn/202612/573131.shtml"
+      },
+      {
+       "date": "2026-12-14",
+       "company": "百曜科技（Vitaura）",
+       "round": "连续两轮融资",
+       "amount": "未披露",
+       "investors": "华控基金、康君资本、零一创投、凯泰资本、齐济投资等",
+       "summary": "AI虚拟细胞（AIVC）企业，半年内第四轮融资。资金用于底层算法、两条高通量数据产线建设及肿瘤、再生医学、抗衰老领域商业化。",
+       "source": "投资界首发",
+       "url": "https://news.pedaily.cn/202612/573176.shtml"
+      },
+      {
+       "date": "2026-12-14",
+       "company": "OpenAI（美国，传闻）",
        "round": "拟IPO",
-       "amount": "传寻求约2500亿美元（约1.6万亿元人民币）估值",
+       "amount": "募资规模与目标估值未定；上一轮估值1.25万亿美元",
        "investors": "—",
-       "summary": "据知情人士，DeepSeek计划在明年2月初之前提交上海上市申请文件；估值较几个月前大幅抬升。截至发稿公司未回应，属市场传闻。",
-       "source": "蓝鲸新闻·投资界",
-       "url": "https://www.pedaily.cn/first/199919.shtml"
+       "summary": "据报道OpenAI私下向IPO行业人士表示，对2027年上半年上市持乐观态度，力争最早于2027年初做好上市准备。",
+       "source": "界面新闻·投资界",
+       "url": "https://www.pedaily.cn/first/200275.shtml"
       },
       {
-       "date": "2026-12-10",
-       "company": "Runlayer（美国）",
-       "round": "B轮",
-       "amount": "9000万美元，估值8.5亿美元，累计融资1.32亿美元",
-       "investors": "Iconiq领投；天使投资人包括微软CEO萨提亚·纳德拉、微软AI负责人苏莱曼、杰夫·韦纳",
-       "summary": "企业级AI智能体（MCP）安全与治理平台：为智能体分配身份、限制权限、记录行为、发现员工私自引入的影子智能体。本轮为一周内完成的预先融资，是公司一年内第三轮。",
-       "source": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "Conduct（英国）",
-       "round": "新一轮",
-       "amount": "1亿美元，投后估值13.5亿美元",
-       "investors": "Iconiq领投，Index Ventures、Creandum等老股东参与",
-       "summary": "伦敦，三位前Palantir高管2024年创立，用AI帮助大型企业理解并更新老旧软件系统。距上一轮（6000万美元A轮）不到6个月，估值约为此前投后3亿美元的4.5倍。",
-       "source": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+       "date": "2026-12-14",
+       "company": "AI算力融资（行业动态）",
+       "round": "芯片担保债务",
+       "amount": "累计约2320亿美元（截至12月）",
+       "investors": "—",
+       "summary": "金融时报测算，以芯片为担保举债购入GPU再出租给AI公司的融资规模达2320亿美元，几乎全部在今年完成；SpaceX近期完成440亿美元同类交易，博通协助为Anthropic相关芯片筹集980亿美元债务。",
+       "source": "格隆汇·新浪财经",
+       "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-14/doc-inkczzwv4707874.shtml"
       }
      ]
     },
@@ -5362,74 +5390,24 @@
      "name": "机器人",
      "items": [
       {
-       "date": "2026-12-10",
-       "company": "LogicOrigin（逻辑起源）",
-       "round": "天使轮",
-       "amount": "超亿元人民币",
-       "investors": "禾赛科技领投，地平线、阳光电源产业基金仁发投资、华测导航参与",
-       "summary": "首次公开亮相，CEO尹炜曾任地平线世界模型团队负责人。定位“物理AI的Claude Code”，用真实操作经验搭建物理沙盒，做代码驱动的物理后训练，构建可端侧部署的具身模型；已与Sharpa签署战略合作。",
-       "source": "机器之心·网易",
-       "url": "https://www.163.com/dy/article/LDPHSU520511AQHO.html"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "山东未来机器人",
-       "round": "C轮",
-       "amount": "数亿元人民币",
-       "investors": "兖矿资本、中信建投资本、中国信保",
-       "summary": "威海，深海作业机器人研发制造，将深化深海作业机器人国产化并拓展铺缆机器人等装备。此前2026年1月完成数亿元B轮。",
-       "source": "投资界·VC情报局",
-       "url": "https://vc.pedaily.cn/invest/469248.html"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "埃禾森智能科技",
-       "round": "天使+轮",
+       "date": "2026-12-11",
+       "company": "原力无限（杭州，具身大脑）",
+       "round": "Pre-B轮",
        "amount": "数千万元人民币",
-       "investors": "祥峰投资领投，清闲智能、Alphaist Partners、库犸科技、桥麦资本跟投；源合资本任独家财务顾问",
-       "summary": "杭州，柔性电子皮肤/智能传感器，资金用于团队建设和产线搭建。",
-       "source": "36氪",
-       "url": "https://36kr.com/newsflashes/4105776324380423"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "绿野行踪",
-       "round": "Pre-A轮",
-       "amount": "亿元级人民币",
        "investors": "未披露",
-       "summary": "上海，封闭及半封闭场地无人驾驶载人接驳车与平台，已获数千台意向订单；华北生产基地与交付中心即将建成投产，支撑交付及日韩等海外市场。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/199785.shtml"
+       "summary": "杭州网12月11日报道“刚完成”。以隐式世界模型为核心路线，三个月内第四轮融资，此前已接连完成近10亿元A轮、A+轮；累计订单金额超5亿元。",
+       "source": "每日商报·杭州网",
+       "url": "https://hznews.hangzhou.com.cn/jingji/content/2026-12/11/content_9404887.htm"
       },
       {
-       "date": "2026-12-10",
-       "company": "Overland AI（美国）",
-       "round": "B轮",
-       "amount": "3.6亿美元，估值15亿美元（含TriplePoint Capital牵头的6000万美元风险债务）",
-       "investors": "Benchmark领投，Paradigm、NEA、Sands Capital等参与",
-       "summary": "自动驾驶地面车辆（军用），已在美军部署测试，累计融资超5亿美元、合同超2.3亿美元。资金用于建设机器人制造工厂、扩产及国际业务。",
-       "source": "PANews",
-       "url": "https://www.panewslab.com/zh-hant/articles/01a25da8-3250-722a-97ef-52522b8e0570"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "Slip Robotics（美国）",
-       "round": "C轮",
-       "amount": "6000万美元，累计融资1.05亿美元",
-       "investors": "Event Horizon Capital领投",
-       "summary": "亚特兰大，装卸月台自动装车机器人，可将原本约45分钟的叉车装车缩短至约5分钟。资金用于扩产、部署与现场服务团队建设。",
-       "source": "Slip Robotics",
-       "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "Black Forest Labs收购mimic robotics（并购）",
-       "round": "并购",
-       "amount": "未披露",
-       "investors": "Black Forest Labs",
-       "summary": "德国图像/视频生成模型公司Black Forest Labs收购苏黎世全栈机器人学习公司mimic（2024年由苏黎世联邦理工研究者创立），60余人并入，成立Black Forest Labs Robotics部门，面向制造商部署端到端机器人系统。",
-       "source": "Black Forest Labs",
-       "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+       "date": "2026-12-14",
+       "company": "追觅（机器人/智能硬件）",
+       "round": "公司动态",
+       "amount": "旗下多家公司股权被冻结，合计超1300万元",
+       "investors": "—",
+       "summary": "天眼查显示追觅锋行科技（苏州）、星空计划（上海）汽车零部件制造等公司股权被冻结。追觅回应称系诉讼中对方申请的财产保全，属正常司法程序，不影响日常经营。",
+       "source": "财联社·投资界",
+       "url": "https://www.pedaily.cn/first/200271.shtml"
       }
      ]
     },
@@ -5438,24 +5416,14 @@
      "name": "新材料",
      "items": [
       {
-       "date": "2026-12-10",
-       "company": "湄南高科（西安湄南生物科技）",
-       "round": "B+轮",
-       "amount": "数千万元人民币",
-       "investors": "陕西嘉宣、真芯云科技等产业资本",
-       "summary": "新型绿色生态复合新材料，核心技术获国际领先评价；资金用于西安总部二期建设、产品研发及市场拓展。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/199762.shtml"
-      },
-      {
-       "date": "2026-12-10",
-       "company": "苏州中科生物医用材料",
-       "round": "A轮",
-       "amount": "千万级美元",
-       "investors": "领航新界领投，向新力基金及老股东参与",
-       "summary": "2016年成立，突破PEEK高温精密注塑及特种工程塑料纳米改性技术，研发全球首个PEEK人工关节植入物（国家创新医疗器械）。资金用于全球化推广和骨健康产品矩阵。",
-       "source": "智通财经·网易",
-       "url": "https://www.163.com/dy/article/LDQ8336505198UNI.html"
+       "date": "2026-12-11",
+       "company": "中创空天（湖南岳阳）",
+       "round": "B轮",
+       "amount": "未披露",
+       "investors": "尚颀资本（上汽投资旗下）",
+       "summary": "航空航天高端轻合金材料与构件制造商（铝合金整体锻环、铝锂合金等），承接中南大学钟掘院士团队成果。来源为投资界VC情报局投融资数据库记录，未见媒体首发报道。",
+       "source": "投资界VC情报局",
+       "url": "https://vc.pedaily.cn/invest"
       }
      ]
     },
@@ -5464,24 +5432,34 @@
      "name": "新能源",
      "items": [
       {
-       "date": "2026-12-10",
-       "company": "聚合聚变（合肥）",
-       "round": "Pre-A轮",
-       "amount": "数亿元人民币",
-       "investors": "市场化头部机构领投（文章未点名）；投资界数据库列示混沌投资、金镒资本、厚雪资本、东方嘉富、国科创投、普华资本、TCL创投等",
-       "summary": "FRC（场反位形）脉冲磁约束聚变装置研制。资金用于装置研制、研发团队扩充和实验条件建设，推进工程化验证。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/199690.shtml"
+       "date": "2026-12-11",
+       "company": "Karman Industries（美国）",
+       "round": "B轮",
+       "amount": "3.2亿美元，投后估值16亿美元",
+       "investors": "Interlagos、Riot Ventures共同领投；Google、Microsoft、Vertiv等参与",
+       "summary": "洛杉矶，AI数据中心无水冷却（超临界CO2冷却机组），首批机组预计2027年夏交付。资金用于建设工厂。",
+       "source": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/"
       },
       {
-       "date": "2026-12-10",
-       "company": "Beebop（比利时）",
-       "round": "A轮",
-       "amount": "2000万美元",
-       "investors": "Left Lane Capital领投，Acclimate Ventures、Susquehanna Sustainable Investments参与，Angular Ventures、Contrarian Ventures跟投",
-       "summary": "安特卫普，分布式能源（户用电池、电动车、光伏）调度基础设施，已接入1.8GW灵活电力，客户包括Engie、Axpo等。",
-       "source": "PR Newswire",
-       "url": "https://www.prnewswire.com/news-releases/beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower-energy-bills-302962501.html"
+       "date": "2026-12-13",
+       "company": "曦华波源（安徽）",
+       "round": "天使轮",
+       "amount": "未披露",
+       "investors": "兴富资本旗下曦合未来基金领投",
+       "summary": "2025年3月成立，可控核聚变核心零部件：高功率太赫兹回旋管及电子回旋共振加热（ECRH）系统，覆盖28–210GHz。资金用于产品研发、工艺与测试平台建设。",
+       "source": "每日经济新闻·新浪财经",
+       "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-13%2Fdoc-inkcypvp5157235.shtml"
+      },
+      {
+       "date": "2026-12-12",
+       "company": "海辰储能 / 宁德时代（行业动态）",
+       "round": "—",
+       "amount": "宁德时代为波兰两项目供货超200MW/800MWh",
+       "investors": "—",
+       "summary": "12月12日海辰储能生态日发布光储融合全场景一体化解决方案及大型长时储能场站解决方案；宁德时代与可再生能源开发商Qair签署波兰储能供货协议。",
+       "source": "证券日报·新浪财经",
+       "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-14%2Fdoc-inkczzwm1745675.shtml"
       }
      ]
     }
