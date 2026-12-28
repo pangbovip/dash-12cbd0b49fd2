@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-25 08:41",
+ "generated_at": "2026-12-28 08:42",
  "tz": "北京时间",
  "kpi": {
-  "total": 22932735.427892722,
-  "cost": 25287593.0,
-  "pl": -2354857.572107278,
-  "pl_pct": -9.312304148944813,
+  "total": 22983138.924020723,
+  "cost": 25289897.0,
+  "pl": -2306758.0759792775,
+  "pl_pct": -9.121263230053003,
   "day_change": {
-   "vs": "2026-12-24",
-   "abs": 5519.444228000939,
-   "pct": 0.024073765571596028
+   "vs": "2026-12-25",
+   "abs": 50403.49612800032,
+   "pct": 0.2197884168091668
   }
  },
  "assets": [
@@ -19,13 +19,13 @@
    "sub": "菜百投资金条 999.9‰ · 18 笔",
    "kind": "gold",
    "cost": 1130945.0,
-   "value": 888406.0,
-   "low": 884112.0,
-   "high": 888406.0,
+   "value": 891570.0,
+   "low": 887276.0,
+   "high": 891570.0,
    "estimated": false,
-   "basis": "菜百基础金价 786.2 元/克（2026-12-25）× 1130.0g；区间下沿取菜百回购价 782.4（基础金价 − 3.8）；市场参考 上金所 Au99.99 2026-12-25 08:41（延时） 782.0",
-   "pl": -242539.0,
-   "pl_pct": -21.44569364557958
+   "basis": "菜百基础金价 789.0 元/克（2026-12-28）× 1130.0g；区间下沿取菜百回购价 785.2（基础金价 − 3.8）；市场参考 上金所 Au99.99 2026-12-25 收盘 782.25",
+   "pl": -239375.0,
+   "pl_pct": -21.165927609211764
   },
   {
    "id": "mtfy",
@@ -33,14 +33,14 @@
    "sub": "北京·海淀 · 130㎡",
    "kind": "cn_property",
    "cost": 13000000,
-   "value": 10115576.7856,
-   "low": 9553150.71632064,
-   "high": 10678002.85487936,
+   "value": 10161073.391040001,
+   "low": 9596117.710498177,
+   "high": 10726029.071581826,
    "estimated": true,
-   "psm": 77812.12912,
+   "psm": 78162.103008,
    "basis": "58同城小区月度均价 × 0.9416（大户型折价，按 2026-10-08 基线校准为 72,000 元/㎡）± 5.6%",
-   "pl": -2884423.214400001,
-   "pl_pct": -22.18787088000001
+   "pl": -2838926.608959999,
+   "pl_pct": -21.83789699199999
   },
   {
    "id": "zhjs",
@@ -62,10 +62,10 @@
    "name": "One Park Drive 2509",
    "sub": "伦敦·Canary Wharf · 44㎡ 开间（studio）",
    "kind": "uk_property",
-   "cost": 6156648.0,
-   "value": 4657276.245006,
-   "low": 4268494.92368376,
-   "high": 5131103.480367479,
+   "cost": 6158952.0,
+   "value": 4659019.135694,
+   "low": 4270092.32088824,
+   "high": 5133023.691238519,
    "estimated": true,
    "gbp": {
     "cost": 720000,
@@ -73,14 +73,14 @@
     "low": 499186.62639999995,
     "high": 600065.8971999999
    },
-   "basis": "EPC 面积 44㎡（474 sq ft）× 同楼 2025–26 年二手成交 £1,054–1,267/sqft（中值取 £1,150）；人民币按 2026-12-24 中间价 8.5509 折算（成本也按当日汇率折算，不含汇兑损益）",
-   "pl": -1499371.7549940003,
-   "pl_pct": -24.353702777777784
+   "basis": "EPC 面积 44㎡（474 sq ft）× 同楼 2025–26 年二手成交 £1,054–1,267/sqft（中值取 £1,150）；人民币按 2026-12-25 中间价 8.5541 折算（成本也按当日汇率折算，不含汇兑损益）",
+   "pl": -1499932.864306,
+   "pl_pct": -24.353702777777777
   }
  ],
  "gold": {
-  "price": 782.0,
-  "price_label": "上金所 Au99.99 2026-12-25 08:41（延时）",
+  "price": 782.25,
+  "price_label": "上金所 Au99.99 2026-12-25 收盘",
   "live": {
    "date": "2026-12-25",
    "last": 782.0,
@@ -1748,13 +1748,20 @@
     "c": 785.59,
     "l": 772.12,
     "h": 788.4
+   },
+   {
+    "d": "2026-12-25",
+    "o": 785.53,
+    "c": 782.25,
+    "l": 778.52,
+    "h": 788.0
    }
   ],
   "caibai": {
-   "base": 786.2,
-   "buyback": 782.4,
-   "bar_retail": 801.2,
-   "date": "2026-12-25",
+   "base": 789.0,
+   "buyback": 785.2,
+   "bar_retail": 804.0,
+   "date": "2026-12-28",
    "source": "http://www.huangjinjiage.cn/talk/20211114/12426.html",
    "note": "第三方汇总，非菜百官方；本机 curl 被拦，需 WebFetch 手动更新。站点标注 2026-12-10：基础金价 819.0、福字/梯形投资金条 834（基础+15）、页面回购 817（基础−2）；估值按用户口径回购=基础金价−3.8，即 815.2。"
   },
@@ -2054,13 +2061,13 @@
     },
     {
      "m": "2026-12",
-     "v": 82638.2
+     "v": 83009.88
     }
    ],
    "summary": {
-    "latest": 82638.2,
-    "mom_pct": 9.81,
-    "yoy_pct": 9.66
+    "latest": 83009.88,
+    "mom_pct": 10.3,
+    "yoy_pct": 10.16
    },
    "deals": [
     {
@@ -2099,7 +2106,7 @@
      "url": "https://beijing.anjuke.com/gufangjia/xiaoqu-50213/"
     }
    ],
-   "psm_est": 77812.12912
+   "psm_est": 78162.103008
   },
   {
    "id": "zhjs",
@@ -2745,48 +2752,48 @@
   ]
  },
  "fx": {
-  "gbp_cny": 8.5509,
-  "usd_cny": 6.704,
-  "date": "2026-12-24",
+  "gbp_cny": 8.5541,
+  "usd_cny": 6.7004,
+  "date": "2026-12-25",
   "kind": "人民银行中间价",
-  "url": "https://www.365area.com/news/pbc_20261224"
+  "url": "https://www.365area.com/news/pbc_20261225"
  },
  "news": {
-  "as_of": "2026-12-25",
-  "window_note": "24小时窗口：覆盖2026年12月24日早间至12月25日早间披露的一级市场投融资及重点产业动态（中国优先、全球补充；适逢欧美圣诞假期，海外一级市场新披露较少）。新材料与新能源过去24小时一级市场新披露偏少，辅以重点战略入股、并购及示范工程里程碑。",
+  "as_of": "2026-12-28",
+  "window_note": "72小时窗口（周一含周末）：覆盖2026年12月25日早间至12月28日早间披露的一级市场投融资及重点产业动态（中国优先、全球补充；适逢周末及欧美圣诞假期，海外新披露偏少）。",
   "sectors": [
    {
     "name": "半导体",
     "items": [
      {
-      "date": "2026-12-24",
-      "company": "鲸鹏芯海（上海）",
-      "round": "Pre-A轮",
-      "amount": "数千万元人民币",
-      "investors": "网宿唯实资本、绍兴万林（万丰集团）、长风汇信联合投资",
-      "summary": "专注星载抗辐照相控阵射频芯片，资金将用于16波束宇航级芯片工程化定型、可靠性鉴定、在轨验证及批量交付。",
+      "date": "2026-12-25",
+      "company": "美心通（深圳）",
+      "round": "天使轮",
+      "amount": "3000万元人民币",
+      "investors": "东吴创业投资独家投资",
+      "summary": "拥有覆盖芯片原厂、授权代理商及电子制造企业的全球采购网络，资金用于升级数字化供应链与紧缺元器件寻源交付。",
       "source": "投资界",
-      "url": "https://news.pedaily.cn/202612/573619.shtml"
+      "url": "https://www.pedaily.cn/first/202522.shtml"
      },
      {
-      "date": "2026-12-24",
-      "company": "国盛量子（安徽）",
-      "round": "A轮",
-      "amount": "近亿元人民币",
-      "investors": "深创投、国创粤港澳基金、川创投、华工科技、清科控股等联合投资",
-      "summary": "专注常温固态量子传感与工业检测，资金投向技术迭代、产品扩容及产能建设，加速在芯片检测与能源电力等场景落地。",
+      "date": "2026-12-25",
+      "company": "英集芯 / 亿芯源",
+      "round": "拟并购（公告阶段）",
+      "amount": "6.48亿元人民币",
+      "investors": "英集芯拟收购亿芯源",
+      "summary": "切入800G/1.6T高速光模块接收端模拟前端芯片赛道，契合AI算力基础设施升级需求。",
       "source": "投资界",
-      "url": "https://news.pedaily.cn/202612/573616.shtml"
+      "url": "https://news.pedaily.cn/20261225/146386.shtml"
      },
      {
-      "date": "2026-12-24",
-      "company": "SK海力士（韩国）",
-      "round": "出资设立AI及半导体基金",
-      "amount": "13.4万亿韩元（约100亿美元）",
-      "investors": "SK海力士公告拟于2027年1—12月按季度现金出资",
-      "summary": "通过外部投资基金布局AI与半导体产业链长期增长红利，提升资本回报。",
-      "source": "投资界/财联社",
-      "url": "https://www.pedaily.cn/first/202156.shtml"
+      "date": "2026-12-25",
+      "company": "西安奕材（688783）",
+      "round": "产业扩产/地方国资合资",
+      "amount": "总投资157亿元人民币",
+      "investors": "合肥国投/合肥经开创投合计增资20亿元；武汉东湖高新平台出资6亿元",
+      "summary": "同日公告合肥97亿元（50万片/月）与武汉追加60亿元两大12英寸硅片扩产项目，巩固国内市占率第一地位。",
+      "source": "证券时报",
+      "url": "https://www.stcn.com/article/detail/4397148.html"
      }
     ]
    },
@@ -2794,44 +2801,44 @@
     "name": "AI",
     "items": [
      {
-      "date": "2026-12-24",
-      "company": "豌豆智能（广州）",
-      "round": "天使+轮",
-      "amount": "亿元级人民币",
-      "investors": "清松资本领投，君联资本跟投（多维资本任独家FA）",
-      "summary": "资金用于AI睡眠算法迭代、首款智能温控床笠量产及北美等全球市场拓展。",
+      "date": "2026-12-25",
+      "company": "曦涟科技（SiClink，上海）",
+      "round": "新一轮融资",
+      "amount": "超亿元人民币",
+      "investors": "深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资；高瓴创投、蓝驰创投持续加码",
+      "summary": "聚焦侵入式双向脑机接口研发，为AI时代生产高保真、可复用的跨物种神经数据集，首批视觉皮层数据已在Hugging Face开源。",
       "source": "投资界",
-      "url": "https://www.pedaily.cn/first/202237.shtml"
+      "url": "https://news.pedaily.cn/202612/573672.shtml"
      },
      {
-      "date": "2026-12-24",
-      "company": "硅基守望",
+      "date": "2026-12-25",
+      "company": "通源量智（上海）",
       "round": "天使轮",
-      "amount": "近亿元人民币",
-      "investors": "顺禧基金、达晨财智领投，新奥资本、水木创投、生辉基金跟投",
-      "summary": "专注AI可解释性研究与应用。",
-      "source": "观点网",
-      "url": "https://www.guandian.hk/article/20261224/10106505.html"
+      "amount": "数千万元人民币",
+      "investors": "顺为资本领投，中科创星、钟鼎资本、浦东创投等跟投",
+      "summary": "资金用于自进化AI研发管线，以及量子编译、自动化校准、算力路由与量超融合核心引擎研发。",
+      "source": "证券时报",
+      "url": "https://stcn.com/article/detail/4395586.html"
      },
      {
-      "date": "2026-12-24",
-      "company": "众联世纪（厦门）",
-      "round": "新一轮战略融资",
-      "amount": "未披露",
-      "investors": "元起资本旗下苏州元起鸿成创业投资合伙企业战略入股",
-      "summary": "双方将在AI应用、数据安全及产业链资源对接方面深化协同，夯实数智安全底座。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/202212.shtml"
+      "date": "2026-12-25",
+      "company": "PettiChat（杭州皮皮窝）",
+      "round": "天使轮",
+      "amount": "千万元级人民币",
+      "investors": "科大讯飞、杭州浩钥企业管理、浙大强鹰相关基金",
+      "summary": "宠物AI语音与情绪识别交互硬件研发商，本轮后正式成为科大讯飞生态合作伙伴。",
+      "source": "36氪/新浪财经",
+      "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001ji67"
      },
      {
-      "date": "2026-12-23",
-      "company": "曜智光科（上海）",
-      "round": "一年内完成两轮融资",
-      "amount": "累计数千万元人民币",
-      "investors": "中科创星、浦东创投、华睿投资",
-      "summary": "人工智能光算力平台，已在数月内获千万元级产品意向订单，并计划启动天使+轮融资。",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4125643956491008"
+      "date": "2026-12-26",
+      "company": "Sablefell（英国）",
+      "round": "Pre-Seed轮",
+      "amount": "700万美元",
+      "investors": "Balderton Capital领投，Revent Capital、Seedcamp、Entrepreneurs First等参投",
+      "summary": "研发自主演进的本土防御型AI安全模型，抵御自动化生成式AI网络攻击并推进欧洲客户部署。",
+      "source": "商传媒/Yahoo",
+      "url": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8Bai%E8%B3%87%E5%AE%89%E6%96%B0%E5%89%B5sablefell%E7%8D%B2700%E8%90%AC%E7%BE%8E%E5%85%83%E7%A8%AE%E5%AD%90%E8%BC%AA%E8%9E%8D%E8%B3%87-%E7%A0%94%E7%99%BC%E9%98%B2%E7%A6%A6%E5%9E%8B%E6%A8%A1%E5%9E%8B%E6%8A%B5%E7%A6%A6%E8%87%AA%E5%8B%95%E5%8C%96%E6%94%BB%E6%93%8A-130626575.html"
      }
     ]
    },
@@ -2839,34 +2846,44 @@
     "name": "机器人",
     "items": [
      {
-      "date": "2026-12-24",
-      "company": "苏度科技",
-      "round": "新一轮融资",
-      "amount": "估值超35亿美元（融资金额未披露）",
-      "investors": "宁德时代溥泉资本持续加码，多家机构跟进",
-      "summary": "资金用于具身智能基础模型研发迭代、建设基于国产算力的具身训练管线，加快在高端装备与算力基础设施等场景落地。",
-      "source": "澎湃新闻",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34776161"
+      "date": "2026-12-25",
+      "company": "因时科技（因时机器人）",
+      "round": "C3轮",
+      "amount": "数亿元人民币",
+      "investors": "中国互联网投资基金、中金资本旗下基金联合领投，长江资本、太平科创等跟投，深创投、启明创投追投",
+      "summary": "重点推进新系列灵巧手研发与灵巧操作算法团队建设，强化机器人核心零部件产业化能力。",
+      "source": "观点网",
+      "url": "https://www.guandian.hk/article/20261225/10107658.html"
      },
      {
-      "date": "2026-12-24",
-      "company": "行之途（江苏）",
-      "round": "Pre-A轮",
-      "amount": "本阶段股权+债权超6000万元人民币",
-      "investors": "中汇金资本",
-      "summary": "聚焦社区室内外配送机器人与智能调度系统，已落地百余个社区场景，2027年中标金额近3亿元。",
-      "source": "投资界",
-      "url": "https://www.pedaily.cn/first/202354.shtml"
-     },
-     {
-      "date": "2026-12-24",
-      "company": "天绛芯华",
+      "date": "2026-12-25",
+      "company": "奥克福科技（苏州）",
       "round": "种子轮",
-      "amount": "未披露",
-      "investors": "成都高新区策源资本种子基金",
-      "summary": "聚焦具身智能场景应用与运营，资金用于技术迭代及文博场景解决方案规模化复制。",
+      "amount": "数千万元人民币",
+      "investors": "香港科技园共同企业加速基金（HKSTP）领投",
+      "summary": "自研AI负压爬壁智能运维机器人，面向基础设施及工业高空高危巡检维护，资金用于产品迭代及海外拓展。",
       "source": "投资界",
-      "url": "https://www.pedaily.cn/first/202177.shtml"
+      "url": "https://news.pedaily.cn/202612/573685.shtml"
+     },
+     {
+      "date": "2026-12-27",
+      "company": "Path Robotics（美国）",
+      "round": "新一轮融资（研究机构披露）",
+      "amount": "3亿美元（估值24.5亿美元）",
+      "investors": "投资方未全量披露（Georgian报告披露，上月交割）",
+      "summary": "工业AI自主焊接机器人公司，加速拓展国防制造等高端工业自动化业务。",
+      "source": "World Today News",
+      "url": "https://www.world-today-news.com/path-robotics-raised-300-million-2-45-billion-valuation/"
+     },
+     {
+      "date": "2026-12-26",
+      "company": "Enact Intelligence（瑞士）",
+      "round": "战略投资",
+      "amount": "未披露",
+      "investors": "日本DIC集团",
+      "summary": "研发物理AI工业机器人系统，突破传统视觉方案在精密工业装配任务中的瓶颈。",
+      "source": "Indian Chemical News",
+      "url": "https://www.indianchemicalnews.com/start-ups/dic-invests-in-swiss-robotics-startup-enact-intelligence-to-advance-physical-ai-technology-33153"
      }
     ]
    },
@@ -2874,14 +2891,34 @@
     "name": "新材料",
     "items": [
      {
-      "date": "2026-12-24",
-      "company": "韶光芯材（长沙）",
-      "round": "D轮",
-      "amount": "近5亿元人民币",
-      "investors": "高投集团下属策源资本（成都策源广益电子信息股权投资基金）",
-      "summary": "国内首家实现高端半导体光掩模基板量产的企业，打通冷加工至镀膜涂胶完整工艺链，资金用于产能建设和业务拓展。",
+      "date": "2026-12-25",
+      "company": "海朴精材",
+      "round": "新一轮融资",
+      "amount": "数千万元人民币",
+      "investors": "中关村发展集团领投",
+      "summary": "依托北理工团队自主研发HTHP-CVD技术，开发高纯钨等超高纯难熔金属靶坯材料，已服务核能、集成电路客户。",
       "source": "观点网",
-      "url": "https://www.guandian.hk/article/20261224/10106873.html"
+      "url": "https://www.guandian.hk/article/20261225/10107594.html"
+     },
+     {
+      "date": "2026-12-25",
+      "company": "海正生材（688203）",
+      "round": "拟定增募资（待股东会审议）",
+      "amount": "不超5.04亿元人民币",
+      "investors": "台州椒江国资旗下椒江红鑫拟认购7500万元等",
+      "summary": "募资投向年产15万吨聚乳酸（PLA）生物降解新材料二期项目及补流还贷。",
+      "source": "观点网",
+      "url": "https://www.guandian.hk/article/20261226/10107684.html"
+     },
+     {
+      "date": "2026-12-27",
+      "company": "Power Diamond Systems（日本）",
+      "round": "材料器件突破",
+      "amount": "—",
+      "investors": "—",
+      "summary": "金刚石（钻石）半导体MOSFET实现15A漏极电流（超此前纪录两倍）并启动DC-DC评估板验证，加速超宽禁带材料产业化。",
+      "source": "投资界",
+      "url": "https://news.pedaily.cn/202612/573742.shtml"
      }
     ]
    },
@@ -2889,33 +2926,34 @@
     "name": "新能源",
     "items": [
      {
-      "date": "2026-12-24",
-      "company": "中创新航（03931.HK）",
-      "round": "港股定向增发/战略入股（已签约待交割）",
-      "amount": "约7.79亿港元（约6.67亿元人民币）",
-      "investors": "小米集团全资子公司 Green Better Limited（认购7384.59万股新H股，12个月禁售）",
-      "summary": "认购完成后小米系持股比例由约1.78%升至约5.71%；85%募资将投向厦门三期20GWh先进电池产线建设。",
-      "source": "21财经",
-      "url": "https://m.21jingji.com/article/20261224/herald/db097c47d874c5225d5d7491ea55ca09.html"
+      "date": "2026-12-25",
+      "company": "卫蓝新能源（北京）",
+      "round": "Pre-IPO轮",
+      "amount": "约20亿元人民币",
+      "investors": "锡创投、惠山国资、恒健资产、中石油昆仑资本、粤财创投、工银资本、陕投基金等",
+      "summary": "中科院物理所孵化的固态电池独角兽，资金用于混合固液及全固态电池研发、产线建设及动力/储能/AIDC/低空场景拓展。",
+      "source": "新浪财经/中关村储能联盟",
+      "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqynx5589069.shtml"
      },
      {
-      "date": "2026-12-24",
-      "company": "穗恒运A / 广州恒运储能科技",
-      "round": "并购与独立储能项目投资",
-      "amount": "总投资不超7.28亿元人民币",
-      "investors": "穗恒运A控股子公司自筹及增资（向宁夏捷诚新能源增资至1.46亿元）",
-      "summary": "拟收购宁夏捷诚新能源100%股权并投建青铜峡200MW/800MWh独立储能电站项目。",
+      "date": "2026-12-26",
+      "company": "上海电气（安徽）储能科技",
+      "round": "B轮",
+      "amount": "超4亿元人民币",
+      "investors": "未披露具体领投方",
+      "summary": "专注液流电池长时储能，巢湖基地年产能已从1GWh翻倍至2GWh，资金用于四条产品线技术迭代与降本。",
+      "source": "中国能源产业发展网",
+      "url": "https://www.ccedia.com/finance_detail/1586465090560487424.html"
+     },
+     {
+      "date": "2026-12-25",
+      "company": "东方新能 × 江苏林洋储能",
+      "round": "产业合资（拟设立）",
+      "amount": "注册资本3亿元人民币",
+      "investors": "东方新能企管中心出资2.1亿元（70%）、林洋储能出资9000万元（30%）",
+      "summary": "合资设立东方林洋新能源，布局风光储及独立共享储能业务。",
       "source": "观点网",
-      "url": "https://www.guandian.hk/article/20261224/10106806.html"
-     },
-     {
-      "date": "2026-12-24",
-      "company": "甘肃通渭“压缩空气+锂电池”组合式储能示范项目",
-      "round": "行业工程里程碑",
-      "amount": "国家电投新疆能源化工投建、上海成套院EPC总承包",
-      "summary": "国内首个压缩空气+锂电池组合式网侧共享储能示范项目在-10℃低温下顺利完成满负荷充放电循环并网发电。",
-      "source": "时代储能网",
-      "url": "https://www.eraes.com.cn/24xiao-shi-re-men-xin-wen/guo-nei-shou-ge-ya-suo-kong-qi-li-dian-chi-zu-he-shi-chu-neng-xiang-mu-wan-cheng-chong-fang-dian-xun-huan-man-fu-he-bing-wang-fa-dian.html"
+      "url": "https://www.guandian.hk/article/20261225/10107544.html"
      }
     ]
    }
@@ -2923,13 +2961,16 @@
  },
  "stale": {
   "sge_hist": false,
-  "sge_live": false,
+  "sge_live": true,
   "fx": false,
   "58_mtfy": false,
   "58_zhjs": false,
-  "lr": false
+  "lr": true
  },
- "warnings": [],
+ "warnings": [
+  "sge_live: SGE live price 0 (closed?)",
+  "lr: HTTP Error 403: Forbidden"
+ ],
  "raw": {
   "sge_hist": [
    {
@@ -4590,6 +4631,13 @@
     "c": 785.59,
     "l": 772.12,
     "h": 788.4
+   },
+   {
+    "d": "2026-12-25",
+    "o": 785.53,
+    "c": 782.25,
+    "l": 778.52,
+    "h": 788.0
    }
   ],
   "sge_live": {
@@ -4601,11 +4649,11 @@
    "fetched_at": "2026-12-25 08:41"
   },
   "fx": {
-   "gbp_cny": 8.5509,
-   "usd_cny": 6.704,
-   "date": "2026-12-24",
+   "gbp_cny": 8.5541,
+   "usd_cny": 6.7004,
+   "date": "2026-12-25",
    "kind": "人民银行中间价",
-   "url": "https://www.365area.com/news/pbc_20261224"
+   "url": "https://www.365area.com/news/pbc_20261225"
   },
   "58_mtfy": [
    [
@@ -4751,13 +4799,13 @@
     },
     {
      "m": "2026-12",
-     "v": 82638.2
+     "v": 83009.88
     }
    ],
    {
-    "latest": 82638.2,
-    "mom_pct": 9.81,
-    "yoy_pct": 9.66
+    "latest": 83009.88,
+    "mom_pct": 10.3,
+    "yoy_pct": 10.16
    }
   ],
   "58_zhjs": [
@@ -5366,41 +5414,41 @@
    }
   ],
   "news": {
-   "as_of": "2026-12-25",
-   "window_note": "24小时窗口：覆盖2026年12月24日早间至12月25日早间披露的一级市场投融资及重点产业动态（中国优先、全球补充；适逢欧美圣诞假期，海外一级市场新披露较少）。新材料与新能源过去24小时一级市场新披露偏少，辅以重点战略入股、并购及示范工程里程碑。",
+   "as_of": "2026-12-28",
+   "window_note": "72小时窗口（周一含周末）：覆盖2026年12月25日早间至12月28日早间披露的一级市场投融资及重点产业动态（中国优先、全球补充；适逢周末及欧美圣诞假期，海外新披露偏少）。",
    "sectors": [
     {
      "name": "半导体",
      "items": [
       {
-       "date": "2026-12-24",
-       "company": "鲸鹏芯海（上海）",
-       "round": "Pre-A轮",
-       "amount": "数千万元人民币",
-       "investors": "网宿唯实资本、绍兴万林（万丰集团）、长风汇信联合投资",
-       "summary": "专注星载抗辐照相控阵射频芯片，资金将用于16波束宇航级芯片工程化定型、可靠性鉴定、在轨验证及批量交付。",
+       "date": "2026-12-25",
+       "company": "美心通（深圳）",
+       "round": "天使轮",
+       "amount": "3000万元人民币",
+       "investors": "东吴创业投资独家投资",
+       "summary": "拥有覆盖芯片原厂、授权代理商及电子制造企业的全球采购网络，资金用于升级数字化供应链与紧缺元器件寻源交付。",
        "source": "投资界",
-       "url": "https://news.pedaily.cn/202612/573619.shtml"
+       "url": "https://www.pedaily.cn/first/202522.shtml"
       },
       {
-       "date": "2026-12-24",
-       "company": "国盛量子（安徽）",
-       "round": "A轮",
-       "amount": "近亿元人民币",
-       "investors": "深创投、国创粤港澳基金、川创投、华工科技、清科控股等联合投资",
-       "summary": "专注常温固态量子传感与工业检测，资金投向技术迭代、产品扩容及产能建设，加速在芯片检测与能源电力等场景落地。",
+       "date": "2026-12-25",
+       "company": "英集芯 / 亿芯源",
+       "round": "拟并购（公告阶段）",
+       "amount": "6.48亿元人民币",
+       "investors": "英集芯拟收购亿芯源",
+       "summary": "切入800G/1.6T高速光模块接收端模拟前端芯片赛道，契合AI算力基础设施升级需求。",
        "source": "投资界",
-       "url": "https://news.pedaily.cn/202612/573616.shtml"
+       "url": "https://news.pedaily.cn/20261225/146386.shtml"
       },
       {
-       "date": "2026-12-24",
-       "company": "SK海力士（韩国）",
-       "round": "出资设立AI及半导体基金",
-       "amount": "13.4万亿韩元（约100亿美元）",
-       "investors": "SK海力士公告拟于2027年1—12月按季度现金出资",
-       "summary": "通过外部投资基金布局AI与半导体产业链长期增长红利，提升资本回报。",
-       "source": "投资界/财联社",
-       "url": "https://www.pedaily.cn/first/202156.shtml"
+       "date": "2026-12-25",
+       "company": "西安奕材（688783）",
+       "round": "产业扩产/地方国资合资",
+       "amount": "总投资157亿元人民币",
+       "investors": "合肥国投/合肥经开创投合计增资20亿元；武汉东湖高新平台出资6亿元",
+       "summary": "同日公告合肥97亿元（50万片/月）与武汉追加60亿元两大12英寸硅片扩产项目，巩固国内市占率第一地位。",
+       "source": "证券时报",
+       "url": "https://www.stcn.com/article/detail/4397148.html"
       }
      ]
     },
@@ -5408,44 +5456,44 @@
      "name": "AI",
      "items": [
       {
-       "date": "2026-12-24",
-       "company": "豌豆智能（广州）",
-       "round": "天使+轮",
-       "amount": "亿元级人民币",
-       "investors": "清松资本领投，君联资本跟投（多维资本任独家FA）",
-       "summary": "资金用于AI睡眠算法迭代、首款智能温控床笠量产及北美等全球市场拓展。",
+       "date": "2026-12-25",
+       "company": "曦涟科技（SiClink，上海）",
+       "round": "新一轮融资",
+       "amount": "超亿元人民币",
+       "investors": "深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资；高瓴创投、蓝驰创投持续加码",
+       "summary": "聚焦侵入式双向脑机接口研发，为AI时代生产高保真、可复用的跨物种神经数据集，首批视觉皮层数据已在Hugging Face开源。",
        "source": "投资界",
-       "url": "https://www.pedaily.cn/first/202237.shtml"
+       "url": "https://news.pedaily.cn/202612/573672.shtml"
       },
       {
-       "date": "2026-12-24",
-       "company": "硅基守望",
+       "date": "2026-12-25",
+       "company": "通源量智（上海）",
        "round": "天使轮",
-       "amount": "近亿元人民币",
-       "investors": "顺禧基金、达晨财智领投，新奥资本、水木创投、生辉基金跟投",
-       "summary": "专注AI可解释性研究与应用。",
-       "source": "观点网",
-       "url": "https://www.guandian.hk/article/20261224/10106505.html"
+       "amount": "数千万元人民币",
+       "investors": "顺为资本领投，中科创星、钟鼎资本、浦东创投等跟投",
+       "summary": "资金用于自进化AI研发管线，以及量子编译、自动化校准、算力路由与量超融合核心引擎研发。",
+       "source": "证券时报",
+       "url": "https://stcn.com/article/detail/4395586.html"
       },
       {
-       "date": "2026-12-24",
-       "company": "众联世纪（厦门）",
-       "round": "新一轮战略融资",
-       "amount": "未披露",
-       "investors": "元起资本旗下苏州元起鸿成创业投资合伙企业战略入股",
-       "summary": "双方将在AI应用、数据安全及产业链资源对接方面深化协同，夯实数智安全底座。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/202212.shtml"
+       "date": "2026-12-25",
+       "company": "PettiChat（杭州皮皮窝）",
+       "round": "天使轮",
+       "amount": "千万元级人民币",
+       "investors": "科大讯飞、杭州浩钥企业管理、浙大强鹰相关基金",
+       "summary": "宠物AI语音与情绪识别交互硬件研发商，本轮后正式成为科大讯飞生态合作伙伴。",
+       "source": "36氪/新浪财经",
+       "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001ji67"
       },
       {
-       "date": "2026-12-23",
-       "company": "曜智光科（上海）",
-       "round": "一年内完成两轮融资",
-       "amount": "累计数千万元人民币",
-       "investors": "中科创星、浦东创投、华睿投资",
-       "summary": "人工智能光算力平台，已在数月内获千万元级产品意向订单，并计划启动天使+轮融资。",
-       "source": "36氪",
-       "url": "https://36kr.com/newsflashes/4125643956491008"
+       "date": "2026-12-26",
+       "company": "Sablefell（英国）",
+       "round": "Pre-Seed轮",
+       "amount": "700万美元",
+       "investors": "Balderton Capital领投，Revent Capital、Seedcamp、Entrepreneurs First等参投",
+       "summary": "研发自主演进的本土防御型AI安全模型，抵御自动化生成式AI网络攻击并推进欧洲客户部署。",
+       "source": "商传媒/Yahoo",
+       "url": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8Bai%E8%B3%87%E5%AE%89%E6%96%B0%E5%89%B5sablefell%E7%8D%B2700%E8%90%AC%E7%BE%8E%E5%85%83%E7%A8%AE%E5%AD%90%E8%BC%AA%E8%9E%8D%E8%B3%87-%E7%A0%94%E7%99%BC%E9%98%B2%E7%A6%A6%E5%9E%8B%E6%A8%A1%E5%9E%8B%E6%8A%B5%E7%A6%A6%E8%87%AA%E5%8B%95%E5%8C%96%E6%94%BB%E6%93%8A-130626575.html"
       }
      ]
     },
@@ -5453,34 +5501,44 @@
      "name": "机器人",
      "items": [
       {
-       "date": "2026-12-24",
-       "company": "苏度科技",
-       "round": "新一轮融资",
-       "amount": "估值超35亿美元（融资金额未披露）",
-       "investors": "宁德时代溥泉资本持续加码，多家机构跟进",
-       "summary": "资金用于具身智能基础模型研发迭代、建设基于国产算力的具身训练管线，加快在高端装备与算力基础设施等场景落地。",
-       "source": "澎湃新闻",
-       "url": "https://www.thepaper.cn/newsDetail_forward_34776161"
+       "date": "2026-12-25",
+       "company": "因时科技（因时机器人）",
+       "round": "C3轮",
+       "amount": "数亿元人民币",
+       "investors": "中国互联网投资基金、中金资本旗下基金联合领投，长江资本、太平科创等跟投，深创投、启明创投追投",
+       "summary": "重点推进新系列灵巧手研发与灵巧操作算法团队建设，强化机器人核心零部件产业化能力。",
+       "source": "观点网",
+       "url": "https://www.guandian.hk/article/20261225/10107658.html"
       },
       {
-       "date": "2026-12-24",
-       "company": "行之途（江苏）",
-       "round": "Pre-A轮",
-       "amount": "本阶段股权+债权超6000万元人民币",
-       "investors": "中汇金资本",
-       "summary": "聚焦社区室内外配送机器人与智能调度系统，已落地百余个社区场景，2027年中标金额近3亿元。",
-       "source": "投资界",
-       "url": "https://www.pedaily.cn/first/202354.shtml"
-      },
-      {
-       "date": "2026-12-24",
-       "company": "天绛芯华",
+       "date": "2026-12-25",
+       "company": "奥克福科技（苏州）",
        "round": "种子轮",
-       "amount": "未披露",
-       "investors": "成都高新区策源资本种子基金",
-       "summary": "聚焦具身智能场景应用与运营，资金用于技术迭代及文博场景解决方案规模化复制。",
+       "amount": "数千万元人民币",
+       "investors": "香港科技园共同企业加速基金（HKSTP）领投",
+       "summary": "自研AI负压爬壁智能运维机器人，面向基础设施及工业高空高危巡检维护，资金用于产品迭代及海外拓展。",
        "source": "投资界",
-       "url": "https://www.pedaily.cn/first/202177.shtml"
+       "url": "https://news.pedaily.cn/202612/573685.shtml"
+      },
+      {
+       "date": "2026-12-27",
+       "company": "Path Robotics（美国）",
+       "round": "新一轮融资（研究机构披露）",
+       "amount": "3亿美元（估值24.5亿美元）",
+       "investors": "投资方未全量披露（Georgian报告披露，上月交割）",
+       "summary": "工业AI自主焊接机器人公司，加速拓展国防制造等高端工业自动化业务。",
+       "source": "World Today News",
+       "url": "https://www.world-today-news.com/path-robotics-raised-300-million-2-45-billion-valuation/"
+      },
+      {
+       "date": "2026-12-26",
+       "company": "Enact Intelligence（瑞士）",
+       "round": "战略投资",
+       "amount": "未披露",
+       "investors": "日本DIC集团",
+       "summary": "研发物理AI工业机器人系统，突破传统视觉方案在精密工业装配任务中的瓶颈。",
+       "source": "Indian Chemical News",
+       "url": "https://www.indianchemicalnews.com/start-ups/dic-invests-in-swiss-robotics-startup-enact-intelligence-to-advance-physical-ai-technology-33153"
       }
      ]
     },
@@ -5488,14 +5546,34 @@
      "name": "新材料",
      "items": [
       {
-       "date": "2026-12-24",
-       "company": "韶光芯材（长沙）",
-       "round": "D轮",
-       "amount": "近5亿元人民币",
-       "investors": "高投集团下属策源资本（成都策源广益电子信息股权投资基金）",
-       "summary": "国内首家实现高端半导体光掩模基板量产的企业，打通冷加工至镀膜涂胶完整工艺链，资金用于产能建设和业务拓展。",
+       "date": "2026-12-25",
+       "company": "海朴精材",
+       "round": "新一轮融资",
+       "amount": "数千万元人民币",
+       "investors": "中关村发展集团领投",
+       "summary": "依托北理工团队自主研发HTHP-CVD技术，开发高纯钨等超高纯难熔金属靶坯材料，已服务核能、集成电路客户。",
        "source": "观点网",
-       "url": "https://www.guandian.hk/article/20261224/10106873.html"
+       "url": "https://www.guandian.hk/article/20261225/10107594.html"
+      },
+      {
+       "date": "2026-12-25",
+       "company": "海正生材（688203）",
+       "round": "拟定增募资（待股东会审议）",
+       "amount": "不超5.04亿元人民币",
+       "investors": "台州椒江国资旗下椒江红鑫拟认购7500万元等",
+       "summary": "募资投向年产15万吨聚乳酸（PLA）生物降解新材料二期项目及补流还贷。",
+       "source": "观点网",
+       "url": "https://www.guandian.hk/article/20261226/10107684.html"
+      },
+      {
+       "date": "2026-12-27",
+       "company": "Power Diamond Systems（日本）",
+       "round": "材料器件突破",
+       "amount": "—",
+       "investors": "—",
+       "summary": "金刚石（钻石）半导体MOSFET实现15A漏极电流（超此前纪录两倍）并启动DC-DC评估板验证，加速超宽禁带材料产业化。",
+       "source": "投资界",
+       "url": "https://news.pedaily.cn/202612/573742.shtml"
       }
      ]
     },
@@ -5503,33 +5581,34 @@
      "name": "新能源",
      "items": [
       {
-       "date": "2026-12-24",
-       "company": "中创新航（03931.HK）",
-       "round": "港股定向增发/战略入股（已签约待交割）",
-       "amount": "约7.79亿港元（约6.67亿元人民币）",
-       "investors": "小米集团全资子公司 Green Better Limited（认购7384.59万股新H股，12个月禁售）",
-       "summary": "认购完成后小米系持股比例由约1.78%升至约5.71%；85%募资将投向厦门三期20GWh先进电池产线建设。",
-       "source": "21财经",
-       "url": "https://m.21jingji.com/article/20261224/herald/db097c47d874c5225d5d7491ea55ca09.html"
+       "date": "2026-12-25",
+       "company": "卫蓝新能源（北京）",
+       "round": "Pre-IPO轮",
+       "amount": "约20亿元人民币",
+       "investors": "锡创投、惠山国资、恒健资产、中石油昆仑资本、粤财创投、工银资本、陕投基金等",
+       "summary": "中科院物理所孵化的固态电池独角兽，资金用于混合固液及全固态电池研发、产线建设及动力/储能/AIDC/低空场景拓展。",
+       "source": "新浪财经/中关村储能联盟",
+       "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqynx5589069.shtml"
       },
       {
-       "date": "2026-12-24",
-       "company": "穗恒运A / 广州恒运储能科技",
-       "round": "并购与独立储能项目投资",
-       "amount": "总投资不超7.28亿元人民币",
-       "investors": "穗恒运A控股子公司自筹及增资（向宁夏捷诚新能源增资至1.46亿元）",
-       "summary": "拟收购宁夏捷诚新能源100%股权并投建青铜峡200MW/800MWh独立储能电站项目。",
+       "date": "2026-12-26",
+       "company": "上海电气（安徽）储能科技",
+       "round": "B轮",
+       "amount": "超4亿元人民币",
+       "investors": "未披露具体领投方",
+       "summary": "专注液流电池长时储能，巢湖基地年产能已从1GWh翻倍至2GWh，资金用于四条产品线技术迭代与降本。",
+       "source": "中国能源产业发展网",
+       "url": "https://www.ccedia.com/finance_detail/1586465090560487424.html"
+      },
+      {
+       "date": "2026-12-25",
+       "company": "东方新能 × 江苏林洋储能",
+       "round": "产业合资（拟设立）",
+       "amount": "注册资本3亿元人民币",
+       "investors": "东方新能企管中心出资2.1亿元（70%）、林洋储能出资9000万元（30%）",
+       "summary": "合资设立东方林洋新能源，布局风光储及独立共享储能业务。",
        "source": "观点网",
-       "url": "https://www.guandian.hk/article/20261224/10106806.html"
-      },
-      {
-       "date": "2026-12-24",
-       "company": "甘肃通渭“压缩空气+锂电池”组合式储能示范项目",
-       "round": "行业工程里程碑",
-       "amount": "国家电投新疆能源化工投建、上海成套院EPC总承包",
-       "summary": "国内首个压缩空气+锂电池组合式网侧共享储能示范项目在-10℃低温下顺利完成满负荷充放电循环并网发电。",
-       "source": "时代储能网",
-       "url": "https://www.eraes.com.cn/24xiao-shi-re-men-xin-wen/guo-nei-shou-ge-ya-suo-kong-qi-li-dian-chi-zu-he-shi-chu-neng-xiang-mu-wan-cheng-chong-fang-dian-xun-huan-man-fu-he-bing-wang-fa-dian.html"
+       "url": "https://www.guandian.hk/article/20261225/10107544.html"
       }
      ]
     }
